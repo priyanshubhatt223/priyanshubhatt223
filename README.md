@@ -1,20 +1,22 @@
-## Hi there 👋,I am Priyanshu Bhatt
+## Hello there!, I am Priyanshu Bhatt
 
 ## about me
 - B .Tech Student at VIT Bhopal
 - Branch: BTech CSE(core)
-- 1st year
+- 2nd year
 
 ## Interests
-- Programming
+- Programming / Development
 - Data Science
 - Problem Solving
 
 ## Skills/ Tools
-- C++
+- C/C++
 - Python
-- Data Structures
+- Java
+- Frontend development (HTML, CSS, JavaScript, Node.js)
+- Sql / PlSql
+- Data Structures and Algorithms
 
 ## Hobbies
 - Competitive Programming
-- Video Editing
